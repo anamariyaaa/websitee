@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ordered/Unordered List</title>
+    <link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Calistoga&family=Matemasie&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Calistoga&family=Fondamento:ital@0;1&family=Matemasie&display=swap" rel="stylesheet">
+
+    <style>
+        body{
+            background-image: url(bg_uo.jpg);
+            background-size: cover;
+        }
+        h1{
+            text-align: center;
+            font-family: "Calistoga", serif;
+            color: #562d85;
+            font-size: 55px;
+            text-shadow: 0px 0px 10px #9374b6,
+                        0px 0px 10px #ab93c5;
+        }
+        h2{
+            font-family: "Fondamento", cursive;
+            margin-left: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    
+    <div class="sidebar" id="sidebar">
+        <a href="autoB.html" class="menu-item">Autobiography</a>
+        <a href="u&o.html" class="menu-item">Ordered and Unordered Lists</a>
+        <a href="m&v.html" class="menu-item">YBVC Mission and Vision</a>
+        <a href="calendar.html" class="menu-item">Web Calendar</a>
+        <a href="gallery.html" class="menu-item">Photo Gallery</a>
+    </div>
+    
+    <div class="header">
+        <a href="index.html" style="color: white; text-decoration: none;">HOME</a>
+    </div>  
+    <h1>Ordered and Unordered Lists</h1>
+
+    <br>
+<h2>Types of Programming Languages</h2>
+
+<ul>
+<li>Procedural Programming Language</li>
+<li>Functional Programming Language</li>
+<li>Object-Oriented Programming Language</li>
+<li>Scripting Programming Language</li>
+<li>Logic Programming Language</li>
+</ul>
+
+<h2>Types of Hardware</h2>
+
+<ol>
+<li>Mouse</li>
+<li>Keyboard</li>
+<li>Monitor</li>
+<li>Scanner</li>
+<li>System Unit</li>
+</ol>
+
+<h2>Types of Software</h2>
+
+<ul>
+<li>Application Software</li>
+<li>System Software</li>
+</ul>
+
+</section>
+
+<script>
+        function toggleMenu() {
+            document.getElementById('sidebar').classList.toggle('open');
+        }
+    </script>
+
+</body>
+</html>
+
+</body>
+</html>

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Memorable Gallery</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Calistoga&family=Matemasie&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        background-image: url(bg_pg.jpg);
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 40px 0;
+    }
+    h1{
+        font-family: "Calistoga", serif;
+        color: rgb(146, 88, 146);
+        font-size: 55px;
+    }
+
+    .gallery-container {
+        width: 100%;
+        max-width: 500px;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .photo-card {
+        background: white;
+        border: 1px solid #dbdbdb;
+        border-radius: 3px;
+    }
+
+    .photo-card img {
+        width: 100%;
+        display: block;
+        cursor: pointer;
+        transition: opacity 0.3s ease;
+    }
+
+    .photo-card img:hover {
+        opacity: 0.9;
+    }
+
+    .caption {
+        padding: 15px;
+        font-size: 14px;
+        line-height: 1.5;
+        color: #262626;
+    }
+
+    .caption b {
+        margin-right: 5px;
+    }
+
+    .lightbox {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.9);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 1000;
+        
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.4s ease;
+    }
+
+    .lightbox:target {
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .lightbox img {
+        max-width: 90%;
+        max-height: 80%;
+        box-shadow: 0 0 20px rgba(0,0,0,0.5);
+        transform: scale(0.8);
+        transition: transform 0.4s ease;
+    }
+
+    .lightbox:target img {
+        transform: scale(1);
+    }
+
+    .close-btn {
+        position: absolute;
+        top: 20px;
+        right: 30px;
+        color: white;
+        text-decoration: none;
+        font-size: 40px;
+        font-weight: 200;
+    }
+
+</style>
+</head>
+<body>
+
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    
+    <div class="sidebar" id="sidebar">
+        <a href="autoB.html" class="menu-item">Autobiography</a>
+        <a href="u&o.html" class="menu-item">Ordered and Unordered Lists</a>
+        <a href="m&v.html" class="menu-item">YBVC Mission and Vision</a>
+        <a href="calendar.html" class="menu-item">Web Calendar</a>
+        <a href="gallery.html" class="menu-item">Photo Gallery</a>
+    </div>
+    
+    <div class="header">
+        <a href="index.html" style="color: white; text-decoration: none;">HOME</a>
+    </div>
+
+    <h1 style="font-weight: 200; margin-bottom: 40px;">Photo Gallery</h1>
+
+    <div class="gallery-container">
+        
+        <div class="photo-card">
+            <a href="#img1"><img src="a.jpg" alt="Mountain View"></a>
+            <div class="caption">
+                <b>One last check-in. ✈️</b> June 20, 2025
+            </div>
+        </div>
+
+        <div class="photo-card">
+            <a href="#img2"><img src="b.jpg" alt="Work Setup"></a>
+            <div class="caption">
+                <b>YBVC Acquaintance Party</b> September 29, 2025
+            </div>
+        </div>
+
+        <div class="photo-card">
+            <a href="#img3"><img src="c.jpg" alt="Forest Trail"></a>
+            <div class="caption">
+                <b>YBVC Intramurals</b> November 15, 2025
+            </div>
+        </div>
+
+        <div class="photo-card">
+            <a href="#img4"><img src="d.jpg" alt="Cup of Coffee"></a>
+            <div class="caption">
+                <b>San Pablo Dump 📸</b> February 11, 2026
+            </div>
+        </div>
+
+        <div class="photo-card">
+            <a href="#img5"><img src="e.jpg" alt="Cityscape"></a>
+            <div class="caption">
+                <b>Valentine's Day</b> February 14. 2026
+            </div>
+        </div>
+
+    </div>
+
+    <div class="lightbox" id="img1">
+        <a href="#" class="close-btn">&times;</a>
+        <img src="a.jpg" alt="Mountain View">
+    </div>
+
+    <div class="lightbox" id="img2">
+        <a href="#" class="close-btn">&times;</a>
+        <img src="b.jpg" alt="Work Setup">
+    </div>
+
+    <div class="lightbox" id="img3">
+        <a href="#" class="close-btn">&times;</a>
+        <img src="c.jpg" alt="Forest Trail">
+    </div>
+
+    <div class="lightbox" id="img4">
+        <a href="#" class="close-btn">&times;</a>
+        <img src="d.jpg" alt="Cup of Coffee">
+    </div>
+
+    <div class="lightbox" id="img5">
+        <a href="#" class="close-btn">&times;</a>
+        <img src="e.jpg" alt="Cityscape">
+    </div>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('sidebar').classList.toggle('open');
+        }
+    </script>
+
+</body>
+</html>

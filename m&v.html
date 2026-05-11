@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YBVC Mission & Vision</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Calistoga&family=Matemasie&display=swap" rel="stylesheet">
+
+</head>
+<style>
+    body{
+        background-image: url(bg_mv.jpg);
+        background-size: cover;
+        
+    }
+    
+    p{
+        text-align: center;
+    }
+    h1{
+        color: #562d85;
+        font-size: 45px; 
+        font-family: "Calistoga", serif;
+        margin-left: 75px;
+    }
+</style>
+<body>
+
+<button class="menu-btn" onclick="toggleMenu()">☰</button>
+    
+    <div class="sidebar" id="sidebar">
+        <a href="autoB.html" class="menu-item">Autobiography</a>
+        <a href="u&o.html" class="menu-item">Ordered and Unordered Lists</a>
+        <a href="m&v.html" class="menu-item">YBVC Mission and Vision</a>
+        <a href="calendar.html" class="menu-item">Web Calendar</a>
+        <a href="gallery.html" class="menu-item">Photo Gallery</a>
+    </div>
+    
+    <div class="header">
+        <a href="index.html" style="color: white; text-decoration: none;">HOME</a>
+    </div>
+
+    <br><br><br><br>
+<h1>MISSION</h1>
+    <p>THE YLLANA BAY VIEW COLLEGE INC. IS COMMITED AS <mark>STEWARD</mark> OF <b>EXCELLENT SERVICE</b> AND <strong>QUALITY EDUCATION</strong> WITH 
+        UTMOST DEDICATION AND COMMITMENT ESPECIALLY TO THE <i>LESS FORTUNATE STUDENTS.</i></p>
+
+        <br><br>
+        <h1>VISION</h1>
+        <p>THE ATTAINMENT OF <strong>QUALITY EDUCATION</strong> AND <em>ACADEMIC EXCELLENCE</em> TO PRODUCE <mark>WELL-ROUNDED INDIVIDUALS.</mark></p>
+
+<script>
+        function toggleMenu() {
+            document.getElementById('sidebar').classList.toggle('open');
+        }
+    </script>
+
+</body>
+</html>

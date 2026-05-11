@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Homepage</title>
+    <link href="https://fonts.googleapis.com/css2?family=Matemasie&display=swap" rel="stylesheet">
+
+    <style>
+        body { 
+            background-image: url(bgg.gif);
+            margin: 0; 
+            font-family: Arial; 
+        }
+
+        h1{
+              font-family: "Matemasie", sans-serif;
+              text-align: center;
+              font-size: 150px;
+              color: #D78FEE;
+        }
+        p{
+            text-align: center;
+            color: #D78FEE;
+            margin-top: -100px;
+        }
+        .sidebar {
+            position: fixed; 
+            left: -200px; 
+            top: 0; 
+            width: 200px; 
+            height: 100%;
+            background: #FDCFFA; 
+            transition: 0.3s; 
+            z-index: 10;
+        }
+        .sidebar.open { 
+            left: 0; 
+        }
+        .menu-btn {
+            position: fixed; 
+            top: 10px; 
+            left: 10px; 
+            background: #D78FEE;
+            color: white; 
+            border: none; 
+            width: 40px; 
+            height: 40px;
+            border-radius: 5px; 
+            cursor: pointer; 
+            z-index: 11;
+        }
+        .menu-item {
+            display: block; 
+            color: #d665cf; 
+            margin: 0;
+            padding: 15px; 
+            text-decoration: none;
+            border-bottom: 1px solid #FDCFFA;
+            margin-top: 60px;
+            margin-bottom: -40px;
+            
+        }
+        .menu-item:hover { 
+            background: #D78FEE; 
+        }
+        .content { 
+            margin-left: 20px; 
+            padding: 60px 20px; 
+        }
+        .header {
+            position: fixed; 
+            top: 0; 
+            right: 20px; 
+            padding: 15px;
+            background: #D78FEE; 
+            color: #9B5DE0;
+        }
+    </style>
+</head>
+<body>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    
+    <div class="sidebar" id="sidebar">
+        <a href="autoB.html" class="menu-item">Autobiography</a>
+        <a href="u&o.html" class="menu-item">Ordered and Unordered Lists</a>
+        <a href="m&v.html" class="menu-item">YBVC Mission and Vision</a>
+        <a href="calendar.html" class="menu-item">Web Calendar</a>
+        <a href="gallery.html" class="menu-item">Photo Gallery</a>
+    </div>
+    
+    <div class="header">
+        <a href="index.html" style="color: white; text-decoration: none;">HOME</a>
+    </div>
+    
+    <div class="content">
+        <h1>Welcome</h1>
+        <p>Click ☰ to open menu with 5 pages</p>
+    </div>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('sidebar').classList.toggle('open');
+        }
+    </script>
+</body>
+</html>

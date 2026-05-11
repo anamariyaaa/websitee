@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Autobiography</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Titan+One&family=WindSong:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Fascinate+Inline&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Titan+One&family=WindSong:wght@400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background-image: url(bg_auto.jpg);
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+h1 {
+
+            font-family: "WindSong", cursive;
+            font-size: 35px;
+            color: #5D1C6A;
+        }
+h2 {
+    font-family: "Fascinate Inline", system-ui;
+    color: #5D1C6A;
+    border-bottom: 4px solid #5D1C6A;
+    padding-bottom: 3px;
+}
+h3 {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 15px;
+}
+
+        .profile-card {
+            background: #D78FEE;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 0 7px 5px #FDCFFA;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .profile-img {
+            width: 200px;
+            height: 200px;
+            border-radius: 37%;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    
+    <div class="sidebar" id="sidebar">
+        <a href="autoB.html" class="menu-item">Autobiography</a>
+        <a href="u&o.html" class="menu-item">Ordered and Unordered Lists</a>
+        <a href="m&v.html" class="menu-item">YBVC Mission and Vision</a>
+        <a href="calendar.html" class="menu-item">Web Calendar</a>
+        <a href="gallery.html" class="menu-item">Photo Gallery</a>
+    </div>
+    
+    <div class="header">
+        <a href="index.html" style="color: white; text-decoration: none;">HOME</a>
+    </div>
+
+    <section class="profile-card">
+        <img src="bg.jpg" alt="Profile Photo" class="profile-img">
+        <h1>About     Me</h1>
+        <p>Hi, I’m Ana Mariya D. Escultos, a BSIT student at Yllana Bay View College. When I’m not coding, I enjoy listening to music, reading manhwa, watching K-dramas, or editing photos and videos. 
+            Learning to program has been a challenging but rewarding journey that completely changed how I see technology. 
+            I’m grateful for the support I had in high school, and I’m excited to keep growing and building my skills here at YBVC as I work toward becoming a programmer.</p>
+    </section>
+
+    <section>
+        <h2>Educational Background</h2>
+        <p>Yllana Bay View College - Bachelor of Science Information Technology (2025 - Present)</p>
+        <p>Zamboanga del Sur National High School-Senior High School (2023 - 2025)</p>
+        <p>Zamboanga del Sur National High School (2019 - 2023)</p>
+        <p>Pagadian City Pilot School (2012 - 2019)</p>
+    </section>
+
+    <section>
+        <h2>Future Aspirations</h2>
+        <p>I hope to become a skilled programmer and accomplish even more in the future. With the knowledge 
+           I’ve gained and the guidance I continue to receive, I’m looking forward to every challenge 
+           ahead as I keep learning and improving my skills.</p>
+    </section>
+
+     <script>
+        function toggleMenu() {
+            document.getElementById('sidebar').classList.toggle('open');
+        }
+    </script>
+
+</body>
+</html>

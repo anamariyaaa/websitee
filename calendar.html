@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Calendar</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    padding: 20px;
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    background-color: white;
+    border-radius: 10px;
+  }
+  th, td {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 17px;
+    border: 1px solid #e0e0e0;
+    padding: 10px;
+    text-align: center;
+    width: 14.28%;
+  }
+  .month-title {
+    font-weight: bold;
+    font-size: 25px;
+    border: none;
+    padding: 15px;
+  }
+  .jan-h { background-color: #d1edfb; }
+  .feb-h { background-color: #fdd7da; }
+  .mar-h { background-color: #e2efda; }
+  .apr-h { background-color: #e5d1fb; }
+  .may-h { background-color: #fde2ed; }
+  .jun-h { background-color: #d1e0fb; }
+  .jul-h { background-color: #fddbd1; }
+  .aug-h { background-color: #fef3d1; }
+  .sep-h { background-color: #f3d1d1; }
+  .oct-h { background-color: #fde4cf; }
+  .nov-h { background-color: #d9d2cc; }
+  .dec-h { background-color: #d1f3e5; }
+</style>
+</head>
+<body>
+
+  <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    
+    <div class="sidebar" id="sidebar">
+        <a href="autoB.html" class="menu-item">Autobiography</a>
+        <a href="u&o.html" class="menu-item">Ordered and Unordered Lists</a>
+        <a href="m&v.html" class="menu-item">YBVC Mission and Vision</a>
+        <a href="calendar.html" class="menu-item">Web Calendar</a>
+        <a href="gallery.html" class="menu-item">Photo Gallery</a>
+    </div>
+    
+    <div class="header">
+        <a href="index.html" style="color: white; text-decoration: none;">HOME</a>
+    </div>
+
+<h1 style="text-align: center;">2026 Calendar</h1>
+
+<div class="calendar-grid">
+
+  <table>
+    <tr>
+      <th colspan="7" class="month-title">January</th>
+    </tr>
+    <tr class="jan-h">
+      <th>S</th>
+      <th>M</th>
+      <th>T</th>
+      <th>W</th>
+      <th>T</th>
+      <th>F</th>
+      <th>S</th>
+    </tr>
+    <tr>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>1</td>
+      <td>2</td>
+      <td style="background-color: #f39494;">3</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">4</td>
+      <td>5</td>
+      <td>6</td>
+      <td>7</td>
+      <td>8</td>
+      <td>9</td>
+      <td style="background-color: #f39494;">10</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">11</td>
+      <td>12</td>
+      <td>13</td>
+      <td>14</td>
+      <td>15</td>
+      <td>16</td>
+      <td style="background-color: #f39494;">17</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">18</td>
+      <td>19</td>
+      <td>20</td>
+      <td>21</td>
+      <td>22</td>
+      <td>23</td>
+      <td style="background-color: #f39494;">24</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">25</td>
+      <td>26</td>
+      <td>27</td>
+      <td>28</td>
+      <td>29</td>
+      <td>30</td>
+      <td style="background-color: #f39494;">31</td>
+    </tr>
+  </table>
+
+  <table>
+    <tr>
+      <th colspan="7" class="month-title">February</th>
+    </tr>
+    <tr class="feb-h">
+      <th>S</th>
+      <th>M</th>
+      <th>T</th>
+      <th>W</th>
+      <th>T</th>
+      <th>F</th>
+      <th>S</th>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">1</td>
+      <td>2</td>
+      <td>3</td>
+      <td>4</td>
+      <td>5</td>
+      <td>6</td>
+      <td style="background-color: #f39494;">7</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">8</td>
+      <td>9</td>
+      <td>10</td>
+      <td>11</td>
+      <td>12</td>
+      <td>13</td>
+      <td style="background-color: #f39494;">14</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">15</td>
+      <td>16</td>
+      <td>17</td>
+      <td>18</td>
+      <td>19</td>
+      <td>20</td>
+      <td style="background-color: #f39494;">21</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">22</td>
+      <td>23</td>
+      <td>24</td>
+      <td>25</td>
+      <td>26</td>
+      <td>27</td>
+      <td style="background-color: #f39494;">28</td>
+    </tr>
+  </table>
+
+  <table>
+    <tr>
+      <th colspan="7" class="month-title">March</th>
+    </tr>
+    <tr class="mar-h">
+      <th>S</th>
+      <th>M</th>
+      <th>T</th>
+      <th>W</th>
+      <th>T</th>
+      <th>F</th>
+      <th>S</th>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">1</td>
+      <td>2</td>
+      <td>3</td>
+      <td>4</td>
+      <td>5</td>
+      <td>6</td>
+      <td style="background-color: #f39494;">7</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">8</td>
+      <td>9</td>
+      <td>10</td>
+      <td>11</td>
+      <td>12</td>
+      <td>13</td>
+      <td style="background-color: #f39494;">14</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">15</td>
+      <td>16</td>
+      <td>17</td>
+      <td>18</td>
+      <td>19</td>
+      <td>20</td>
+      <td style="background-color: #f39494;">21</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">22</td>
+      <td>23</td>
+      <td>24</td>
+      <td>25</td>
+      <td>26</td>
+      <td>27</td>
+      <td style="background-color: #f39494;">28</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">29</td>
+      <td>30</td>
+      <td>31</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </table>
+
+  <table>
+    <tr>
+      <th colspan="7" class="month-title">April</th>
+    </tr>
+    <tr class="apr-h">
+      <th>S</th>
+      <th>M</th>
+      <th>T</th>
+      <th>W</th>
+      <th>T</th>
+      <th>F</th>
+      <th>S</th>
+    </tr>
+    <tr>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>1</td>
+      <td>2</td>
+      <td>3</td>
+      <td style="background-color: #f39494;">4</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">5</td>
+      <td>6</td>
+      <td>7</td>
+      <td>8</td>
+      <td>9</td>
+      <td>10</td>
+      <td style="background-color: #f39494;">11</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">12</td>
+      <td>13</td>
+      <td>14</td>
+      <td>15</td>
+      <td>16</td>
+      <td>17</td>
+      <td style="background-color: #f39494;">18</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">19</td>
+      <td>20</td>
+      <td>21</td>
+      <td>22</td>
+      <td>23</td>
+      <td>24</td>
+      <td style="background-color: #f39494;">25</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">26</td>
+      <td>27</td>
+      <td>28</td>
+      <td>29</td>
+      <td>30</td>
+      <td></td>
+      <td></td>
+    </tr>
+  </table>
+
+  <table>
+    <tr>
+      <th colspan="7" class="month-title">May</th>
+    </tr>
+    <tr class="may-h">
+      <th>S</th>
+      <th>M</th>
+      <th>T</th>
+      <th>W</th>
+      <th>T</th>
+      <th>F</th>
+      <th>S</th>
+    </tr>
+    <tr>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>1</td>
+      <td style="background-color: #f39494;">2</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">3</td>
+      <td>4</td>
+      <td>5</td>
+      <td>6</td>
+      <td>7</td>
+      <td>8</td>
+      <td style="background-color: #f39494;">9</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">10</td>
+      <td>11</td>
+      <td>12</td>
+      <td>13</td>
+      <td>14</td>
+      <td>15</td>
+      <td style="background-color: #f39494;">16</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">17</td>
+      <td>18</td>
+      <td>19</td>
+      <td>20</td>
+      <td>21</td>
+      <td>22</td>
+      <td style="background-color: #f39494;">23</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">24</td>
+      <td>25</td>
+      <td>26</td>
+      <td>27</td>
+      <td>28</td>
+      <td>29</td>
+      <td style="background-color: #f39494;">30</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">31</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </table>
+
+  <table>
+    <tr>
+      <th colspan="7" class="month-title">June</th>
+    </tr>
+    <tr class="jun-h">
+      <th>S</th>
+      <th>M</th>
+      <th>T</th>
+      <th>W</th>
+      <th>T</th>
+      <th>F</th>
+      <th>S</th>
+    </tr>
+    <tr>
+      <td></td>
+      <td>1</td>
+      <td>2</td>
+      <td>3</td>
+      <td>4</td>
+      <td>5</td>
+      <td style="background-color: #f39494;">6</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">7</td>
+      <td>8</td>
+      <td>9</td>
+      <td>10</td>
+      <td>11</td>
+      <td>12</td>
+      <td style="background-color: #f39494;">13</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">14</td>
+      <td>15</td>
+      <td>16</td>
+      <td>17</td>
+      <td>18</td>
+      <td>19</td>
+      <td style="background-color: #f39494;">20</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">21</td>
+      <td>22</td>
+      <td>23</td>
+      <td>24</td>
+      <td>25</td>
+      <td>26</td>
+      <td style="background-color: #f39494;">27</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">28</td>
+      <td>29</td>
+      <td>30</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </table>
+
+  <table>
+    <tr>
+      <th colspan="7" class="month-title">July</th>
+    </tr>
+    <tr class="jul-h">
+      <th>S</th>
+      <th>M</th>
+      <th>T</th>
+      <th>W</th>
+      <th>T</th>
+      <th>F</th>
+      <th>S</th>
+    </tr>
+    <tr>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>1</td>
+      <td>2</td>
+      <td>3</td>
+      <td style="background-color: #f39494;">4</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">5</td>
+      <td>6</td>
+      <td>7</td>
+      <td>8</td>
+      <td>9</td>
+      <td>10</td>
+      <td style="background-color: #f39494;">11</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">12</td>
+      <td>13</td>
+      <td>14</td>
+      <td>15</td>
+      <td>16</td>
+      <td>17</td>
+      <td style="background-color: #f39494;">18</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">19</td>
+      <td>20</td>
+      <td>21</td>
+      <td>22</td>
+      <td>23</td>
+      <td>24</td>
+      <td style="background-color: #f39494;">25</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">26</td>
+      <td>27</td>
+      <td>28</td>
+      <td>29</td>
+      <td>30</td>
+      <td>31</td>
+      <td></td>
+    </tr>
+  </table>
+
+  <table>
+    <tr>
+      <th colspan="7" class="month-title">August</th>
+    </tr>
+    <tr class="aug-h">
+      <th>S</th>
+      <th>M</th>
+      <th>T</th>
+      <th>W</th>
+      <th>T</th>
+      <th>F</th>
+      <th>S</th>
+    </tr>
+    <tr>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td style="background-color: #f39494;">1</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">2</td>
+      <td>3</td>
+      <td>4</td>
+      <td>5</td>
+      <td>6</td>
+      <td>7</td>
+      <td style="background-color: #f39494;">8</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">9</td>
+      <td>10</td>
+      <td>11</td>
+      <td>12</td>
+      <td>13</td>
+      <td>14</td>
+      <td style="background-color: #f39494;">15</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">16</td>
+      <td>17</td>
+      <td>18</td>
+      <td>19</td>
+      <td>20</td>
+      <td>21</td>
+      <td style="background-color: #f39494;">22</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">23</td>
+      <td>24</td>
+      <td>25</td>
+      <td>26</td>
+      <td>27</td>
+      <td>28</td>
+      <td style="background-color: #f39494;">29</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">30</td>
+      <td>31</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </table>
+
+  <table>
+    <tr>
+      <th colspan="7" class="month-title">September</th>
+    </tr>
+    <tr class="sep-h">
+      <th>S</th>
+      <th>M</th>
+      <th>T</th>
+      <th>W</th>
+      <th>T</th>
+      <th>F</th>
+      <th>S</th>
+    </tr>
+    <tr>
+      <td></td>
+      <td></td>
+      <td>1</td>
+      <td>2</td>
+      <td>3</td>
+      <td>4</td>
+      <td style="background-color: #f39494;">5</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">6</td>
+      <td>7</td>
+      <td>8</td>
+      <td>9</td>
+      <td>10</td>
+      <td>11</td>
+      <td style="background-color: #f39494;">12</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">13</td>
+      <td>14</td>
+      <td>15</td>
+      <td>16</td>
+      <td>17</td>
+      <td>18</td>
+      <td style="background-color: #f39494;">19</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">20</td>
+      <td>21</td>
+      <td>22</td>
+      <td>23</td>
+      <td>24</td>
+      <td>25</td>
+      <td style="background-color: #f39494;">26</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">27</td>
+      <td>28</td>
+      <td>29</td>
+      <td>30</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </table>
+
+  <table>
+    <tr>
+      <th colspan="7" class="month-title">October</th>
+    </tr>
+    <tr class="oct-h">
+      <th>S</th>
+      <th>M</th>
+      <th>T</th>
+      <th>W</th>
+      <th>T</th>
+      <th>F</th>
+      <th>S</th>
+    </tr>
+    <tr>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>1</td>
+      <td>2</td>
+      <td style="background-color: #f39494;">3</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">4</td>
+      <td>5</td>
+      <td>6</td>
+      <td>7</td>
+      <td>8</td>
+      <td>9</td>
+      <td style="background-color: #f39494;">10</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">11</td>
+      <td>12</td>
+      <td>13</td>
+      <td>14</td>
+      <td>15</td>
+      <td>16</td>
+      <td style="background-color: #f39494;">17</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">18</td>
+      <td>19</td>
+      <td>20</td>
+      <td>21</td>
+      <td>22</td>
+      <td>23</td>
+      <td style="background-color: #f39494;">24</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">25</td>
+      <td>26</td>
+      <td>27</td>
+      <td>28</td>
+      <td>29</td>
+      <td>30</td>
+      <td style="background-color: #f39494;">31</td>
+    </tr>
+  </table>
+
+  <table>
+    <tr>
+      <th colspan="7" class="month-title">November</th>
+    </tr>
+    <tr class="nov-h">
+      <th>S</th>
+      <th>M</th>
+      <th>T</th>
+      <th>W</th>
+      <th>T</th>
+      <th>F</th>
+      <th>S</th>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">1</td>
+      <td>2</td>
+      <td>3</td>
+      <td>4</td>
+      <td>5</td>
+      <td>6</td>
+      <td style="background-color: #f39494;">7</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">8</td>
+      <td>9</td>
+      <td>10</td>
+      <td>11</td>
+      <td>12</td>
+      <td>13</td>
+      <td style="background-color: #f39494;">14</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">15</td>
+      <td>16</td>
+      <td>17</td>
+      <td>18</td>
+      <td>19</td>
+      <td>20</td>
+      <td style="background-color: #f39494;">21</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">22</td>
+      <td>23</td>
+      <td>24</td>
+      <td>25</td>
+      <td>26</td>
+      <td>27</td>
+      <td style="background-color: #f39494;">28</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">29</td>
+      <td>30</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </table>
+
+  <table>
+    <tr>
+      <th colspan="7" class="month-title">December</th>
+    </tr>
+    <tr class="dec-h">
+      <th>S</th>
+      <th>M</th>
+      <th>T</th>
+      <th>W</th>
+      <th>T</th>
+      <th>F</th>
+      <th>S</th>
+    </tr>
+    <tr>
+      <td></td>
+      <td></td>
+      <td>1</td>
+      <td>2</td>
+      <td>3</td>
+      <td>4</td>
+      <td style="background-color: #f39494;">5</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">6</td>
+      <td>7</td>
+      <td>8</td>
+      <td>9</td>
+      <td>10</td>
+      <td>11</td>
+      <td style="background-color: #f39494;">12</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">13</td>
+      <td>14</td>
+      <td>15</td>
+      <td>16</td>
+      <td>17</td>
+      <td>18</td>
+      <td style="background-color: #f39494;">19</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">20</td>
+      <td>21</td>
+      <td>22</td>
+      <td>23</td>
+      <td>24</td>
+      <td>25</td>
+      <td style="background-color: #f39494;">26</td>
+    </tr>
+    <tr>
+      <td style="background-color: #f39494;">27</td>
+      <td>28</td>
+      <td>29</td>
+      <td>30</td>
+      <td>31</td>
+      <td></td>
+      <td></td>
+    </tr>
+  </table>
+
+</div>
+
+<script>
+
+function toggleMenu() {
+    document.getElementById('sidebar').classList.toggle('open');
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+    let popup = document.createElement('div');
+    popup.style.cssText = 'position:fixed;background:#ff6b6b;color:white;padding:10px;border-radius:10px;font-size:16px;box-shadow:0 5px 15px rgba(0,0,0,0.3);display:none;z-index:9999;pointer-events:none;';
+    document.body.appendChild(popup);
+
+    document.querySelectorAll('td').forEach(cell => {
+        if (cell.textContent.match(/^\d+$/)) { 
+            cell.style.cursor = 'pointer';
+            cell.onmouseenter = () => {
+                let month = cell.closest('table').querySelector('.month-title').textContent;
+                popup.innerHTML = `${cell.textContent} ${month} 2026`;
+                popup.style.display = 'block';
+                cell.style.transform = 'scale(1.2)';
+            };
+            cell.onmouseleave = () => {
+                popup.style.display = 'none';
+                cell.style.transform = 'scale(1)';
+            };
+        }
+    });
+
+    document.querySelectorAll('.calendar-grid table').forEach(table => {
+        table.onmouseenter = () => {
+            let month = table.querySelector('.month-title').textContent;
+            popup.innerHTML = `${month} 2026<br><small>Hover days for details!</small>`;
+            popup.style.display = 'block';
+            table.style.transform = 'scale(1.02)';
+        };
+        table.onmouseleave = () => {
+            popup.style.display = 'none';
+            table.style.transform = 'scale(1)';
+        };
+    });
+
+    document.onmousemove = (e) => {
+        popup.style.left = e.pageX + 10 + 'px';
+        popup.style.top = e.pageY + 10 + 'px';
+    };
+});
+    </script>
+
+</body>
+</html>
